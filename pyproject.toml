@@ -1,0 +1,21 @@
+ [build-system]
+ requires = ["setuptools>=61.0"]
+ build-backend = "setuptools.build_meta"
+
+ [project]
+ name = "quietshot"
+ version = "0.1.0"
+ description = "CLI tool to mute colors, darken images, quiet details, and apply motion blur"
+ authors = [
+   { name = "Quietshot Generator", email = "noreply@example.com" }
+ ]
+ readme = "README.md"
+ requires-python = ">=3.8"
+ dependencies = [
+   "Pillow>=9.0.0",
+   "numpy>=1.19.0"
+ ]
+
+ [project.scripts]
+ quietshot = "quietshot.cli:main"
+quietshot-gui = "quietshot.gui:main"

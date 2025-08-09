@@ -1,0 +1,26 @@
+ # Byte-compiled / optimized / DLL files
+ __pycache__/
+ *.py[cod]
+ *$py.class
+
+ # Distribution / packaging
+ dist/
+ build/
+ *.egg-info/
+
+ # Virtual environments
+ .venv/
+ venv/
+ ENV/
+ env/
+
+ # Jupyter Notebook caches
+ .ipynb_checkpoints
+
+ # PyCharm / VS Code
+ .idea/
+ .vscode/
+
+ # OS Files
+ .DS_Store
+ Thumbs.db
